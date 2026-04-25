@@ -1,0 +1,30 @@
+{
+  "name": "apex-forge-transcendent",
+  "version": "0.1.0",
+  "description": "APEX FORGE TRANSCENDENT — multi-agent code analysis and remediation pipeline.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "keywords": [
+    "agents",
+    "llm",
+    "typescript",
+    "code-analysis",
+    "security"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.18",
+    "typescript": "^5.8.3"
+  }
+}
