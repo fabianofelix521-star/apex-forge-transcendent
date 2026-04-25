@@ -10,14 +10,18 @@
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "check": "tsc --noEmit -p tsconfig.json"
+    "check": "tsc --noEmit -p tsconfig.json",
+    "validate": "npm run check && npm run build",
+    "install:agent": "node scripts/install-vscode-agent.mjs"
   },
   "keywords": [
     "agents",
+    "copilot",
     "llm",
     "typescript",
     "code-analysis",
-    "security"
+    "security",
+    "vscode-agent"
   ],
   "license": "MIT",
   "dependencies": {
